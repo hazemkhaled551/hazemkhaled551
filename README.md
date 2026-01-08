@@ -53,17 +53,7 @@ const hazemAzmy = {
 };
 ```
 
-## 📊 GitHub Stats
 
-<div align="center">
-  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hazemkhaled551&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hazemkhaled551&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=hazemkhaled551&theme=tokyonight&hide_border=true)
-
-</div>
 
 
 ## 📫 Let's Connect!
@@ -82,8 +72,7 @@ I'm always excited to collaborate on new and exciting projects!
 ### 💭 Quote of the Day
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-### 👀 Profile Views
-![Visitor Count](https://profile-counter.glitch.me/hazemkhaled551/count.svg)
+
 
 **"From zero to hero, one line of code at a time"** 🚀
 
