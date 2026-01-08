@@ -1,18 +1,94 @@
-# 💫 About Me:
-Hi there! I'm Hazem Azmy, a passionate and dedicated Frontend Developer with strong experience in transforming creative ideas and designs into modern, interactive, and responsive web applications.<br><br>I specialize in core web technologies such as HTML5, CSS3, and JavaScript (ES6+), with a deep focus on building scalable and dynamic applications using React. My work emphasizes clean, maintainable code, enhanced performance, and delivering seamless user experiences (UX).<br><br>Whether you need a project built from scratch, new features developed, or an existing interface improved, I’m committed to providing high-quality solutions tailored to your goals.<br><br>Currently, I am pursuing a Bachelor’s degree in Computer Science at Matrouh University (October 2022 – July 2026).
+# Hi there! I'm Hazem Azmy 👋
+
+<div align="center">
+  
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Frontend+Developer;React+Specialist;UI%2FUX+Enthusiast;Always+Learning+New+Things)](https://git.io/typing-svg)
+
+</div>
+
+## 🚀 About Me
+
+A dedicated and passionate Frontend Developer specializing in transforming creative ideas and designs into modern, interactive, and responsive web applications. I focus on building exceptional user experiences using the latest technologies and best practices.
+
+- 🎓 Computer Science Student at Matrouh University (2022 - 2026)
+- 💼 Specialized in React and modern web application development
+- 🎯 Passionate about writing clean and maintainable code
+- 🌱 Constantly learning and improving my skills
+- ⚡ Love optimizing performance and user experience
+
+## 🛠️ Tech Stack
+
+### Frontend Core
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### Styling & UI
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+
+### Tools & Version Control
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+
+## 💡 What I Do
+
+```javascript
+const hazemAzmy = {
+  role: "Frontend Developer",
+  location: "Alexandria, Egypt",
+  education: "Computer Science Student",
+  skills: {
+    languages: ["JavaScript (ES6+)", "HTML5", "CSS3"],
+    frameworks: ["React", "Bootstrap", "Tailwind CSS"],
+    tools: ["Git", "GitHub", "VS Code", "Figma"],
+    focus: ["Responsive Design", "Clean Code", "Performance Optimization"]
+  },
+  currentlyLearning: ["TypeScript", "Next.js", "Advanced React Patterns"],
+  motto: "Clean code, better performance, exceptional UX"
+};
+```
+
+## 📊 GitHub Stats
+
+<div align="center">
+  
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hazemkhaled551&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hazemkhaled551&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=hazemkhaled551&theme=tokyonight&hide_border=true)
+
+</div>
 
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/hazem.khaled.61838) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/haze.m8892) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hazem-khaled-b139ba356) 
+## 📫 Let's Connect!
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=hazemkhaled551&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=hazemkhaled551&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=hazemkhaled551&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+I'm always excited to collaborate on new and exciting projects!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hazem-khaled-b139ba356/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://hazemkhaled551.github.io/Hazem-Azmy-Portoflio/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zmyhazemkhaled@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hazemkhaled551)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=hazemkhaled551&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+  
+### 💭 Quote of the Day
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+### 👀 Profile Views
+![Visitor Count](https://profile-counter.glitch.me/hazemkhaled551/count.svg)
+
+**"From zero to hero, one line of code at a time"** 🚀
+
+</div>
+
+---
+
+⭐️ From [Hazem Azmy](https://github.com/hazemkhaled551)
